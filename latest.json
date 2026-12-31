@@ -1,0 +1,11 @@
+{
+  "version": "1.0.3",
+  "notes": "v1.0.3",
+  "pub_date": "2026-12-31T00:53:28.256Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVFlkQnBjZDVwR05kMjN4MHFCd2IreUc1ZDZBQjBRM0lNeGlHZjRiV2dISk1OdlJGVHk3czl5QkkzaDJ0VThGSmlkb015dFVhelVyZmJqckIrTGp1SUkzdGNIbjJrV3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc4NDA4CWZpbGU6bWNzLXBvcnRhYmxlLXYxLjAuMy14NjQuZXhlCXZlcnNpb246MS4wLjMKZGswdVpveHo2aU05SldSWmJ5cVBqNWFWNTh3ZHdZTzdtZ2cyRVdkS3FOU2cxc1JrbE9lbVV0NUEzVkIvQld6c0RjODB4ekNLUWhSR0NnNXdlZEs3Q1E9PQo=",
+      "url": "https://raw.githubusercontent.com/hanoch799/appearance-model-cost-estimator-releases/main/v1.0.3/mcs-portable-v1.0.3-x64.exe"
+    }
+  }
+}
